@@ -1,0 +1,123 @@
+/* ==========================================================================
+   CONFIGURACIÓN GENERAL
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8fafc; /* Fondo blanco grisáceo muy limpio */
+    color: #1e293b;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Título de la página */
+h1 {
+    color: #0f172a; /* Azul Oscuro */
+    font-size: 2.2rem;
+    font-weight: 700;
+    text-transform: capitalize;
+    margin-bottom: 5px;
+    letter-spacing: -0.5px;
+}
+
+/* Línea decorativa inferior debajo del título */
+h1::after {
+    content: '';
+    display: block;
+    width: 280px;
+    height: 4px;
+    background-color: #dc2626; /* Rojo Intenso */
+    margin: 10px 0 30px 0;
+    border-radius: 2px;
+}
+
+/* ==========================================================================
+   ESTRUCTURA DE LA TABLA
+   ========================================================================== */
+.table-container {
+    width: 100%;
+    max-width: 900px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e2e8f0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+/* Encabezado de la tabla */
+thead th {
+    background-color: #0f172a; /* Azul Oscuro */
+    color: #ffffff; /* Texto Blanco */
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 16px 20px;
+    letter-spacing: 0.5px;
+    border-bottom: 3px solid #dc2626; /* Línea de acento en Rojo Intenso */
+}
+
+/* Celdas del cuerpo de la tabla */
+tbody td {
+    padding: 14px 20px;
+    font-size: 0.9rem;
+    color: #334155;
+    border-bottom: 1px solid #e2e8f0;
+    transition: background-color 0.2s ease;
+}
+
+/* Filas pares (Efecto cebra para facilitar la lectura) */
+tbody tr:nth-child(even) {
+    background-color: #f1f5f9;
+}
+
+/* Efecto Hover interactivo al pasar el mouse */
+tbody tr:hover {
+    background-color: #eaeefe; /* Azul muy suave de selección */
+    cursor: pointer;
+}
+
+/* ==========================================================================
+   ESTADOS DE LA API (Cargando y Errores)
+   ========================================================================== */
+/* Celda de Carga */
+#Contenido tr td[colspan="4"] {
+    text-align: center;
+    font-weight: 600;
+    font-style: italic;
+    color: #64748b;
+    padding: 35px;
+    background-color: #ffffff;
+}
+
+/* Estado de Error (Se activa dinámicamente desde el JS si falla algo) */
+.error-state {
+    color: #dc2626 !important; /* Texto en Rojo Intenso */
+    background-color: #fff5f5 !important; /* Fondo sutil rojizo suave */
+    font-weight: bold;
+    text-align: center;
+}
+
+footer {
+    width: 100%;
+    background-color: #0f172a; /* El mismo Azul Oscuro principal */
+    color: #ffffff; /* Texto Blanco */
+    text-align: center;
+    padding: 15px 20px;
+    margin-top: auto; /* Empuja el footer al fondo de la pantalla */
+    font-size: 0.85rem;
+    border-top: 3px solid #dc2626; /* El detalle en Rojo Intenso */
+}
+
